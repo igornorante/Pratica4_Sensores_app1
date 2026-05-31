@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txt_lanterna"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lanterna"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="10dp">
+
+    </TextView>
+
+    <TextView
+        android:id="@+id/txt_vibracao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Vibração"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="320dp">
+
+    </TextView>
+
+    <Switch
+        android:id="@+id/swt_lanterna"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/txt_lanterna"
+        android:layout_marginLeft="10dp">
+    </Switch>
+
+    <Switch
+        android:id="@+id/swt_vibracao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/swt_lanterna"
+        android:layout_marginLeft="280dp"
+        android:layout_below="@+id/txt_vibracao"
+        >
+    </Switch>
+
+    <Button
+        android:id="@+id/btn_classificar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/swt_lanterna"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="300dp"
+        android:text="Classificar Leituras">
+    </Button>
+
+</RelativeLayout>
